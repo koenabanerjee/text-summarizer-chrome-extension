@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Text summarizer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1 class="heading">Text summarizer</h1>
+      <p class="subheading">Summarize selected text instantly</p>
+    </header>
+
+    <div class="content">
+      <div id="loader" class="loader hidden"></div>
+
+      <div id="output" class="output empty">
+        Select text on any page and click summarize
+      </div>
+
+      <div class="buttons">
+        <button id="summarize" class="primary">Summarize</button>
+        <button id="copy">Copy</button>
+        <button id="clear">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
